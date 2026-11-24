@@ -9,16 +9,16 @@
 
 
 ## Switches
-set_property -dict { PACKAGE_PIN V17 IOSTANDARD LVCMOS33 } [ get_ports { A_in[0] } ]
-set_property -dict { PACKAGE_PIN V16 IOSTANDARD LVCMOS33 } [ get_ports { A_in[1] } ]
-set_property -dict { PACKAGE_PIN W16 IOSTANDARD LVCMOS33 } [ get_ports { A_in[2] } ]
-set_property -dict { PACKAGE_PIN W17 IOSTANDARD LVCMOS33 } [ get_ports { B_in[0] } ]
-set_property -dict { PACKAGE_PIN W15 IOSTANDARD LVCMOS33 } [ get_ports { B_in[1] } ]
-set_property -dict { PACKAGE_PIN V15 IOSTANDARD LVCMOS33 } [ get_ports { B_in[2] } ]
-set_property -dict { PACKAGE_PIN W14 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel[0] } ]
-set_property -dict { PACKAGE_PIN W13 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel[1] } ]
-set_property -dict { PACKAGE_PIN V2 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel[2] } ]
-set_property -dict { PACKAGE_PIN T3 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel[3] } ]
+set_property -dict {PACKAGE_PIN V17 IOSTANDARD LVCMOS33} [get_ports {A_in[0]}]
+set_property -dict {PACKAGE_PIN V16 IOSTANDARD LVCMOS33} [get_ports {A_in[1]}]
+set_property -dict {PACKAGE_PIN W16 IOSTANDARD LVCMOS33} [get_ports {A_in[2]}]
+set_property -dict {PACKAGE_PIN W17 IOSTANDARD LVCMOS33} [get_ports {B_in[0]}]
+set_property -dict {PACKAGE_PIN W15 IOSTANDARD LVCMOS33} [get_ports {B_in[1]}]
+set_property -dict {PACKAGE_PIN V15 IOSTANDARD LVCMOS33} [get_ports {B_in[2]}]
+set_property -dict {PACKAGE_PIN W14 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel[0]}]
+set_property -dict {PACKAGE_PIN W13 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel[1]}]
+set_property -dict {PACKAGE_PIN V2 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel[2]}]
+set_property -dict {PACKAGE_PIN T3 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel[3]}]
 # set_property -dict { PACKAGE_PIN T2 IOSTANDARD LVCMOS33 } [ get_ports { sw [ 10 ] } ]
 # set_property -dict { PACKAGE_PIN R3 IOSTANDARD LVCMOS33 } [ get_ports { sw [ 11 ] } ]
 # set_property -dict { PACKAGE_PIN W2 IOSTANDARD LVCMOS33 } [ get_ports { sw [ 12 ] } ]
@@ -28,24 +28,24 @@ set_property -dict { PACKAGE_PIN T3 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel[
 
 
 ## LEDs
-set_property -dict { PACKAGE_PIN U16 IOSTANDARD LVCMOS33 } [ get_ports { A[0] } ]
-set_property -dict { PACKAGE_PIN E19 IOSTANDARD LVCMOS33 } [ get_ports { A[1] } ]
-set_property -dict { PACKAGE_PIN U19 IOSTANDARD LVCMOS33 } [ get_ports { A[2] } ]
-set_property -dict { PACKAGE_PIN V19 IOSTANDARD LVCMOS33 } [ get_ports { B[0] } ]
-set_property -dict { PACKAGE_PIN W18 IOSTANDARD LVCMOS33 } [ get_ports { B[1] } ]
-set_property -dict { PACKAGE_PIN U15 IOSTANDARD LVCMOS33 } [ get_ports { B[2] } ]
-set_property -dict { PACKAGE_PIN U14 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel_out[0] } ]
-set_property -dict { PACKAGE_PIN V14 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel_out[1] } ]
-set_property -dict { PACKAGE_PIN V13 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel_out[2] } ]
-set_property -dict { PACKAGE_PIN V3 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Sel_out[3] } ]
-set_property -dict { PACKAGE_PIN W3 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Out[0] } ]
+set_property -dict {PACKAGE_PIN U16 IOSTANDARD LVCMOS33} [get_ports {A[0]}]
+set_property -dict {PACKAGE_PIN E19 IOSTANDARD LVCMOS33} [get_ports {A[1]}]
+set_property -dict {PACKAGE_PIN U19 IOSTANDARD LVCMOS33} [get_ports {A[2]}]
+set_property -dict {PACKAGE_PIN V19 IOSTANDARD LVCMOS33} [get_ports {B[0]}]
+set_property -dict {PACKAGE_PIN W18 IOSTANDARD LVCMOS33} [get_ports {B[1]}]
+set_property -dict {PACKAGE_PIN U15 IOSTANDARD LVCMOS33} [get_ports {B[2]}]
+set_property -dict {PACKAGE_PIN U14 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel_out[0]}]
+set_property -dict {PACKAGE_PIN V14 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel_out[1]}]
+set_property -dict {PACKAGE_PIN V13 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel_out[2]}]
+set_property -dict {PACKAGE_PIN V3 IOSTANDARD LVCMOS33} [get_ports {ALU_Sel_out[3]}]
+set_property -dict {PACKAGE_PIN W3 IOSTANDARD LVCMOS33} [get_ports {ALU_Out[0]}]
 
 
-set_property -dict { PACKAGE_PIN U3 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Out[1] } ]
-set_property -dict { PACKAGE_PIN P3 IOSTANDARD LVCMOS33 } [ get_ports { ALU_Out[2] } ]
-set_property -dict { PACKAGE_PIN N3 IOSTANDARD LVCMOS33 } [ get_ports Carry_Out ]
-set_property -dict { PACKAGE_PIN P1 IOSTANDARD LVCMOS33 } [ get_ports Zero ]
-set_property -dict { PACKAGE_PIN L1 IOSTANDARD LVCMOS33 } [ get_ports Overflow ]
+set_property -dict {PACKAGE_PIN U3 IOSTANDARD LVCMOS33} [get_ports {ALU_Out[1]}]
+set_property -dict {PACKAGE_PIN P3 IOSTANDARD LVCMOS33} [get_ports {ALU_Out[2]}]
+set_property -dict {PACKAGE_PIN N3 IOSTANDARD LVCMOS33} [get_ports Carry_Out]
+set_property -dict {PACKAGE_PIN P1 IOSTANDARD LVCMOS33} [get_ports Zero]
+set_property -dict {PACKAGE_PIN L1 IOSTANDARD LVCMOS33} [get_ports Overflow]
 
 
 ##7 Segment Display
@@ -205,10 +205,13 @@ set_property -dict { PACKAGE_PIN L1 IOSTANDARD LVCMOS33 } [ get_ports Overflow ]
 
 
 ## Configuration options , can be used for all designs
-set_property CONFIG_VOLTAGE 3.3 [ current_design ]
-set_property CFGBVS VCCO [ current_design ]
+set_property CONFIG_VOLTAGE 3.3 [current_design]
+set_property CFGBVS VCCO [current_design]
 
 
-set_property BITSTREAM.GENERAL.COMPRESS TRUE [ current_design ]
-set_property BITSTREAM.CONFIG.CONFIGRATE 33 [ current_design ]
-set_property CONFIG_MODE SPIx4 [ current_design ]
+set_property BITSTREAM.GENERAL.COMPRESS TRUE [current_design]
+set_property BITSTREAM.CONFIG.CONFIGRATE 33 [current_design]
+set_property CONFIG_MODE SPIx4 [current_design]
+
+create_clock -period 10.000 -name clk -waveform {0.000 5.000}
+
