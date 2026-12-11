@@ -31,3 +31,12 @@ vivado_pid*.str
 .DS_Store
 __MACOSX/
 Thumbs.db
+
+# Vivado synthesis checkpoints
+*.dcp
+
+# Course starter/handout files and scratch folders
+LAB_2/lab2_files/
+LAB_4/Lab4_files/
+LAB_4/Claude outputs/
+_tmp_img/
