@@ -1,47 +1,38 @@
 # Pipelined_RISC-V
 
-Coursework for EECS 112L (UC Irvine): building up a 32-bit MIPS processor in Verilog, from a basic ALU to a single-cycle datapath and a pipelined design. Projects are built and simulated in Xilinx Vivado.
+Coursework for EECS 112L (UC Irvine): a 32-bit MIPS processor built in Verilog, from a basic ALU through a single-cycle datapath and a five-stage pipeline, finishing with synthesis on a Digilent Basys 3 FPGA. Designs are simulated and synthesized in Xilinx Vivado.
+
+![ALU running on the Basys 3](LAB_5/images/basys3/case_06_add_overflow.jpg)
+
+*The processor's ALU on the Basys 3: signed add overflow (-4 + -1). Switches set the operands, LEDs show the result and flags.*
 
 ## Labs
 
-| Lab | Topic | Location |
+| Lab | Topic | Folder |
 | --- | --- | --- |
-| 1 | ALU and flip-flops (ALU, D flip-flops with set/reset and PC, testbenches) | `LAB_1/` |
-| 2 | Single-cycle MIPS processor (R-type, `addi`, `lw`, `sw`, `beq`, `j`) | `LAB_2/` |
-| 3 | MIPS assembly and machine-code programs run on the Lab 2 processor | `LAB_3/` |
-| 4 | Pipelined processor with hazard detection and forwarding | `LAB_4/` (in progress) |
+| 1 | ALU and D flip-flops: finding and fixing bugs, waveform verification | [LAB_1](LAB_1/) |
+| 2 | Single-cycle MIPS processor | [LAB_2](LAB_2/) |
+| 3 | MIPS assembly programs run on the Lab 2 processor | [LAB_3](LAB_3/) |
+| 4 | Pipelined processor with hazard detection and forwarding | [LAB_4](LAB_4/) |
+| 5 | FPGA synthesis: counter, pipelined processor, and the ALU on a Basys 3 | [LAB_5](LAB_5/) |
 
-Each lab has a write-up with waveform screenshots and design notes. Reports on `main` are listed in the layout below; the rest are on the lab branches.
-
-## Repository layout
-
-```
-LAB_1/
-  LAB_1.xpr                  Vivado project
-  LAB_1.srcs/                design sources and testbenches
-  Steven_Kuzhipala_Lab1.pdf  report
-LAB_2/
-  LAB_2/LAB_2.xpr            Vivado project
-  LAB_2/LAB_2.srcs/          datapath, control, ALU, memories, testbench
-  lab2_files/                starter files provided with the lab
-LAB_3/
-  lab3.txt                   assembly and machine code for each program
-  Steven_Kuzhipala_Lab3.pdf  report
-```
+Each folder has its own README. Labs 1, 3, and 5 include the report PDF, and the READMEs reuse figures from those reports.
 
 ## Running a simulation
 
-1. Open the lab's `.xpr` file in Vivado.
-2. Select the testbench as the simulation top module (`tb_alu`, `tb_dff_PC`, `tb_dff_SR` for Lab 1; `tb_mips_32` for Lab 2).
+1. Open the lab's `.xpr` file in Vivado (`LAB_2/LAB_2/LAB_2.xpr`, `LAB_4/LAB_4/LAB_4.xpr`, and so on).
+2. Set the testbench as the simulation top module (`tb_alu`, `tb_dff_SR`, `tb_dff_PC` for Lab 1; `tb_mips_32` for Labs 2 to 4).
 3. Run Behavioral Simulation.
 
-Vivado regenerates its `.cache`, `.sim`, `.hw`, and `.ip_user_files` folders on open; they are not tracked.
+Vivado regenerates its `.cache`, `.sim`, `.hw`, `.runs`, and `.ip_user_files` folders, so they are not tracked.
 
 ## Branches
 
 | Branch | Contents |
 | --- | --- |
 | `main` | Current state of all labs |
-| `ALU_Fixes_8Bit` | Lab 1 work, including documentation of errors found and design choices |
+| `ALU_Fixes_8Bit` | Lab 1 development, including notes on errors found and design choices |
 | `MIPS_Processor_Single_Cycle` | Lab 2 development history |
-| `C_on_MIPs_Processor` | Lab 3 development history (same tip as `main`) |
+| `C_on_MIPs_Processor` | Lab 3 development history |
+| `Counter_on_Basys3` | First Basys 3 bring-up with a counter |
+| `ALU_Basys3` | ALU on the Basys 3 and the Lab 5 projects |
